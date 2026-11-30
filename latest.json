@@ -1,9 +1,9 @@
 {
-  "version": "1.2.7",
-  "file": "DATUM-1.2.7.asar",
-  "size": 4454048,
-  "sha256": "34b585124b33e9fcf09a94c155e25cf2f72a46d77cf5528a4e99bb4816974df6",
-  "notes": "Fix: the active / overdue list now closes when you click away, including before you start editing; a tall list no longer covers its own figure.",
-  "publishedAt": "2026-11-23T15:59:31.267Z",
-  "signature": "bHv82wbvuTcjHe8CcOi65EmcjFH2BSJcLew63VgZ8j8mqa1TXgPGWB2NbqOggT3m7T48XCLA01uF5YTe8CKGAA=="
+  "version": "1.2.9",
+  "file": "DATUM-1.2.9.asar",
+  "size": 4456055,
+  "sha256": "f6b9af7ad72531dae289b13e89c0d2e516ae22af4d3cfdbb4e99caa24e087401",
+  "notes": "Project Start: choose the date first. Arrow keys and typing just change the date; press Enter or click away to open Shift programme. Also: programmes open ready to edit.",
+  "publishedAt": "2026-11-30T17:39:49.847Z",
+  "signature": "jJHx3Bn8R57henrN4iBgj3IzRMPI654tt/wFGuxNfI8z4EV9RtvpMlHUJhaX9HIYijs8B30WdIMzo8M6iFx7Bw=="
 }
