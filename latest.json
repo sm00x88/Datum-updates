@@ -1,9 +1,9 @@
 {
-  "version": "1.3.2",
-  "file": "DATUM-1.3.2.asar",
-  "size": 4484203,
-  "sha256": "61b69824e9ff629903beb666e9516018e49376a3727a400ab60349494b714478",
-  "notes": "Leave types (Holiday, Sick, Maternity / paternity, Other). Each section's share of the fee now shows on the programme, and the fee split opens and closes clearly.",
-  "publishedAt": "2026-12-01T16:08:08.696Z",
-  "signature": "lcJ3Mr0S9eyf5rb/w+izd62/fqHJ+jkXtjuvCkyuc8HvorHnoMuRwGSSMYQ4z9uAU29Uol492dROnvN2/OtACA=="
+  "version": "1.4.0",
+  "file": "DATUM-1.4.0.asar",
+  "size": 4497829,
+  "sha256": "ffb3b516a495a84d2f476d9ce5cf576978b9d3e07f90d6e855ad20587867fd33",
+  "notes": "Licences: new studios get a 30-day trial; studios already using DATUM keep working fully with no key needed. Enter a licence key under ⋯ → Licence…",
+  "publishedAt": "2026-12-01T16:28:26.886Z",
+  "signature": "ilppULvGOT3P5BH5VdEIpxjg69dKxyGw1sT/pDm1UAX7BX48gCkWvc/YpqoCN1ZwwwP+8bQ130S+UjcGQQSVCw=="
 }
