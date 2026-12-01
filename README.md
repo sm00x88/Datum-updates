@@ -4,6 +4,8 @@ Public update feed for DATUM apps. Installed copies read this repository to find
 
 - `latest.json` and `files/` — the current DATUM (Studio & Project) update.
 - `project/latest.json` and `project/files/` — the current standalone DATUM Project update.
+- `downloads/` — installers to download (DATUM for Mac). See [downloads/README.md](downloads/README.md). These large files are
+  stored with Git LFS; the update files above are not.
 
 Each `latest.json` gives the version, size, SHA-256 and signature of its update file.
 

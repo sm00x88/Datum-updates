@@ -1,0 +1,2 @@
+43471029732ca08ab095068c9fb40558c4a748a37df4e9981f4b3f7f0bafc8ee  DATUM-Mac-AppleSilicon.zip
+fb5f2a98b7ddcc0b88c79d2948f53b706a1eaa2ae38254330dda84be860c598c  DATUM-Mac-Intel.zip
