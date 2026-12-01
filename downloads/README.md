@@ -1,5 +1,8 @@
 # Download DATUM
 
+**[DATUM user guide (PDF)](https://github.com/sm00x88/Datum-updates/raw/main/downloads/DATUM-User-Guide.pdf)**: also inside DATUM
+under ⋯ → User guide.
+
 **DATUM 1.4.2 for Mac** (macOS 12 or newer). Not yet notarised by Apple: see step 3.
 
 Which one? Apple menu → About This Mac:

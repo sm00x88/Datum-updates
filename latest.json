@@ -1,9 +1,9 @@
 {
-  "version": "1.4.2",
-  "file": "DATUM-1.4.2.asar",
-  "size": 4500133,
-  "sha256": "5f495e97c92702dd90beee60412154a1c1c2c3c4aa4e29c73ce5931f1b6d79ed",
-  "notes": "Programmes now show their chart properly on narrow screens and phones.",
-  "publishedAt": "2026-12-01T20:39:57.776Z",
-  "signature": "cnrN218mecSgfkvo0FtBAjS4GSaggB5Zc9k9wlpg7742/0cfjGifJtGD9ZL9YO4HY/sVj68OBeU6n/kxqF6GBA=="
+  "version": "1.4.3",
+  "file": "DATUM-1.4.3.asar",
+  "size": 5433646,
+  "sha256": "0361dbefb2285cd9d259535bb6044e6ddf9e00ed862e0f881ba98f763aa41e51",
+  "notes": "A user guide: ⋯ → User guide opens it in DATUM, and Save as PDF keeps a copy. PDFs no longer have a grey border.",
+  "publishedAt": "2026-12-01T21:51:45.395Z",
+  "signature": "PMN4uvT6UKpV2DnwRAdzgYAR9iLYVrbMf0GCksna84cWbhp9kS/wsArIj76ckjTvYojZBE1uH0w0gjtUyZu0Aw=="
 }
