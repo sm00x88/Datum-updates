@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "file": "DATUM-1.4.1.asar",
-  "size": 4498746,
-  "sha256": "253ae4e23643d0895162b6d7339cd427bb1c8fb84b7b640a78437995356766b7",
-  "notes": "Licences now count the people who use DATUM, not the people you plan: plan your whole team, however many users you have.",
-  "publishedAt": "2026-12-01T16:51:32.304Z",
-  "signature": "83xoJFyJBItNzQX1yXp/BP8nrf3kksY6Vtrrw+gF8IiFsPwE8f4LMH/ZpetmjTjzLleTdKuSmPmdCtau9Q0hCg=="
+  "version": "1.4.2",
+  "file": "DATUM-1.4.2.asar",
+  "size": 4500133,
+  "sha256": "5f495e97c92702dd90beee60412154a1c1c2c3c4aa4e29c73ce5931f1b6d79ed",
+  "notes": "Programmes now show their chart properly on narrow screens and phones.",
+  "publishedAt": "2026-12-01T20:39:57.776Z",
+  "signature": "cnrN218mecSgfkvo0FtBAjS4GSaggB5Zc9k9wlpg7742/0cfjGifJtGD9ZL9YO4HY/sVj68OBeU6n/kxqF6GBA=="
 }
