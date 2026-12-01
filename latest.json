@@ -1,9 +1,9 @@
 {
-  "version": "1.2.9",
-  "file": "DATUM-1.2.9.asar",
-  "size": 4456055,
-  "sha256": "f6b9af7ad72531dae289b13e89c0d2e516ae22af4d3cfdbb4e99caa24e087401",
-  "notes": "Project Start: choose the date first. Arrow keys and typing just change the date; press Enter or click away to open Shift programme. Also: programmes open ready to edit.",
-  "publishedAt": "2026-11-30T17:39:49.847Z",
-  "signature": "jJHx3Bn8R57henrN4iBgj3IzRMPI654tt/wFGuxNfI8z4EV9RtvpMlHUJhaX9HIYijs8B30WdIMzo8M6iFx7Bw=="
+  "version": "1.3.0",
+  "file": "DATUM-1.3.0.asar",
+  "size": 4481780,
+  "sha256": "a56cdc30aba47a55b0251ab9190fba2360f032a6d7cd30c31f6cca83777862da",
+  "notes": "Welcome to DATUM 1.3.0: start projects from built-in templates or copy one of your own, set up your studio (name, team, logo) in one step, explore a demo studio, and your logo on programme PDFs.",
+  "publishedAt": "2026-12-01T14:05:15.164Z",
+  "signature": "2MKWZigyLfZP1fhb06N3PNfL+F32wuwxK8Z7RYPOOMwc32o1R4AWZvudb+QGZ3t9MVux0vhAiE5s0vvAMXd9AQ=="
 }
