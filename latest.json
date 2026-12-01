@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "file": "DATUM-1.3.1.asar",
-  "size": 4482507,
-  "sha256": "838af15e148735a0bcc17fff8830429ca621bfb5bc93765dba680be11857c511",
-  "notes": "Your studio logo now shows in the top bar, next to the studio name, as well as on programme PDFs.",
-  "publishedAt": "2026-12-01T15:16:44.399Z",
-  "signature": "GQ9pamRuPOSCIDyVt8evZ9xO7j3JPfx7KhbOoIJVi9YdTzzzBXAw9BcnSxHrIcOgForb1hUJsyLYpbWZpgM8DA=="
+  "version": "1.3.2",
+  "file": "DATUM-1.3.2.asar",
+  "size": 4484203,
+  "sha256": "61b69824e9ff629903beb666e9516018e49376a3727a400ab60349494b714478",
+  "notes": "Leave types (Holiday, Sick, Maternity / paternity, Other). Each section's share of the fee now shows on the programme, and the fee split opens and closes clearly.",
+  "publishedAt": "2026-12-01T16:08:08.696Z",
+  "signature": "lcJ3Mr0S9eyf5rb/w+izd62/fqHJ+jkXtjuvCkyuc8HvorHnoMuRwGSSMYQ4z9uAU29Uol492dROnvN2/OtACA=="
 }
