@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "file": "DATUM-1.4.0.asar",
-  "size": 4497829,
-  "sha256": "ffb3b516a495a84d2f476d9ce5cf576978b9d3e07f90d6e855ad20587867fd33",
-  "notes": "Licences: new studios get a 30-day trial; studios already using DATUM keep working fully with no key needed. Enter a licence key under ⋯ → Licence…",
-  "publishedAt": "2026-12-01T16:28:26.886Z",
-  "signature": "ilppULvGOT3P5BH5VdEIpxjg69dKxyGw1sT/pDm1UAX7BX48gCkWvc/YpqoCN1ZwwwP+8bQ130S+UjcGQQSVCw=="
+  "version": "1.4.1",
+  "file": "DATUM-1.4.1.asar",
+  "size": 4498746,
+  "sha256": "253ae4e23643d0895162b6d7339cd427bb1c8fb84b7b640a78437995356766b7",
+  "notes": "Licences now count the people who use DATUM, not the people you plan: plan your whole team, however many users you have.",
+  "publishedAt": "2026-12-01T16:51:32.304Z",
+  "signature": "83xoJFyJBItNzQX1yXp/BP8nrf3kksY6Vtrrw+gF8IiFsPwE8f4LMH/ZpetmjTjzLleTdKuSmPmdCtau9Q0hCg=="
 }
