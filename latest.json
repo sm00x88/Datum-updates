@@ -1,9 +1,9 @@
 {
-  "version": "1.4.6",
-  "file": "DATUM-1.4.6.asar",
-  "size": 5442490,
-  "sha256": "14b410c4ad0b7d03f685cd4eea66f3de22eae302cb1c98aa9a8ca763ad98b170",
-  "notes": "Clearer rate hints in Edit team: “£80 in use” when someone has no Studio rate yet.",
-  "publishedAt": "2026-12-02T12:25:09.843Z",
-  "signature": "wHk/xclmBrf2mkTG5+3VezeYmf6TwOQAJOwaUPGOON3c0p9W0VTRP0QEc2L0rJmp0F8Rc6cSHKm2WcXGxi9dBw=="
+  "version": "1.4.7",
+  "file": "DATUM-1.4.7.asar",
+  "size": 5539731,
+  "sha256": "e9a080d6590203fc2011e3da8e045b6fe752fc3ecc9c3d781ff58761c965bd7b",
+  "notes": "New: Studio → Fees shows every live job's fee spent, progress and pace side by side, as at today or any past day. Fee spent now updates daily.",
+  "publishedAt": "2026-12-02T15:32:17.893Z",
+  "signature": "FHVCNKDwxWQGqSxhLcQ99+BmYNmzPtJ5SDgAg5VoJ35eth2ovrMuCT12Lh0m6m+Y/DkTcVipSFfS/xH70gPeCg=="
 }
