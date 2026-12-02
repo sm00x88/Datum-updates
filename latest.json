@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "file": "DATUM-1.5.0.asar",
-  "size": 5530691,
-  "sha256": "b2c4be70eceb2d3520b9cb66c8362ebb84b9b2e03b09eeb3dddad1d2a05896b2",
-  "notes": "DATUM is now called Linework. Only the name has changed: your programmes, team, settings and licence carry on exactly as before.",
-  "publishedAt": "2026-12-02T21:33:08.795Z",
-  "signature": "X1Vt041UKNVWC32Vo74/V2vxypKvFsi45WmcHizV1myWaNV1rcPabl+ws2Y/4QhJZAz1SwlbN+QI5lc44W4pBw=="
+  "version": "1.5.1",
+  "file": "DATUM-1.5.1.asar",
+  "size": 5531004,
+  "sha256": "ffb8b059ac21c6265e60b511f1b383cb411cc90851c85e0af7ebe537c184a325",
+  "notes": "Licence keys now start LINEWORK1- (keys you already have still work).",
+  "publishedAt": "2026-12-02T22:03:02.294Z",
+  "signature": "j6OrdnKtOScVVhh0xQZhV9sTmhG67P4ctUFL3hm4sAaGFAq/5F2KHvVygnMzqNa4mJvvXvacL6NZIhLBLfjDDQ=="
 }
