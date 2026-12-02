@@ -1,9 +1,9 @@
 {
-  "version": "1.4.8",
-  "file": "DATUM-1.4.8.asar",
-  "size": 5526617,
-  "sha256": "92f57813e6a924df0dd18f8150f37385cd793d7f45c5a646da3342049393981b",
-  "notes": "Easier first hour: fewer warnings on a new programme, a tidier ⋯ menu (Open a project file…), a clearer task window, Costs and PDF export, and UK dates (14/10/2026).",
-  "publishedAt": "2026-12-02T16:54:11.216Z",
-  "signature": "zymVzocLXeY38Cg6imAYAIASGgWtizSrcmYLcZAli+OGYONpCV80q15xVW1DuHIlkYZViRCMWLaZfpEByHkSBA=="
+  "version": "1.5.0",
+  "file": "DATUM-1.5.0.asar",
+  "size": 5530691,
+  "sha256": "b2c4be70eceb2d3520b9cb66c8362ebb84b9b2e03b09eeb3dddad1d2a05896b2",
+  "notes": "DATUM is now called Linework. Only the name has changed: your programmes, team, settings and licence carry on exactly as before.",
+  "publishedAt": "2026-12-02T21:33:08.795Z",
+  "signature": "X1Vt041UKNVWC32Vo74/V2vxypKvFsi45WmcHizV1myWaNV1rcPabl+ws2Y/4QhJZAz1SwlbN+QI5lc44W4pBw=="
 }
