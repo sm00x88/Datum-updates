@@ -1,9 +1,9 @@
 {
-  "version": "1.4.5",
-  "file": "DATUM-1.4.5.asar",
-  "size": 5442042,
-  "sha256": "df6fd23c456aae1590523b44e648d6e4062880930ab60d873a49b2f3a3f2d8fa",
-  "notes": "Departments: choose who's in each one straight from the Departments window. The Studio changes notice can be hidden with ×.",
-  "publishedAt": "2026-12-02T11:30:50.262Z",
-  "signature": "T0QnMfI3/R3aOkTMyWCO/2tsih3VhNF9KiYEHiNd2/O/b7hVeDevQsqOXt2DSIAd23P1tuRWKsIF+EF2DvwTDQ=="
+  "version": "1.4.6",
+  "file": "DATUM-1.4.6.asar",
+  "size": 5442490,
+  "sha256": "14b410c4ad0b7d03f685cd4eea66f3de22eae302cb1c98aa9a8ca763ad98b170",
+  "notes": "Clearer rate hints in Edit team: “£80 in use” when someone has no Studio rate yet.",
+  "publishedAt": "2026-12-02T12:25:09.843Z",
+  "signature": "wHk/xclmBrf2mkTG5+3VezeYmf6TwOQAJOwaUPGOON3c0p9W0VTRP0QEc2L0rJmp0F8Rc6cSHKm2WcXGxi9dBw=="
 }
