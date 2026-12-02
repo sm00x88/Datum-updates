@@ -1,9 +1,9 @@
 {
-  "version": "1.4.7",
-  "file": "DATUM-1.4.7.asar",
-  "size": 5539731,
-  "sha256": "e9a080d6590203fc2011e3da8e045b6fe752fc3ecc9c3d781ff58761c965bd7b",
-  "notes": "New: Studio → Fees shows every live job's fee spent, progress and pace side by side, as at today or any past day. Fee spent now updates daily.",
-  "publishedAt": "2026-12-02T15:32:17.893Z",
-  "signature": "FHVCNKDwxWQGqSxhLcQ99+BmYNmzPtJ5SDgAg5VoJ35eth2ovrMuCT12Lh0m6m+Y/DkTcVipSFfS/xH70gPeCg=="
+  "version": "1.4.8",
+  "file": "DATUM-1.4.8.asar",
+  "size": 5526617,
+  "sha256": "92f57813e6a924df0dd18f8150f37385cd793d7f45c5a646da3342049393981b",
+  "notes": "Easier first hour: fewer warnings on a new programme, a tidier ⋯ menu (Open a project file…), a clearer task window, Costs and PDF export, and UK dates (14/10/2026).",
+  "publishedAt": "2026-12-02T16:54:11.216Z",
+  "signature": "zymVzocLXeY38Cg6imAYAIASGgWtizSrcmYLcZAli+OGYONpCV80q15xVW1DuHIlkYZViRCMWLaZfpEByHkSBA=="
 }
