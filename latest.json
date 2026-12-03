@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "file": "DATUM-1.5.1.asar",
-  "size": 5531004,
-  "sha256": "ffb8b059ac21c6265e60b511f1b383cb411cc90851c85e0af7ebe537c184a325",
-  "notes": "Licence keys now start LINEWORK1- (keys you already have still work).",
-  "publishedAt": "2026-12-02T22:03:02.294Z",
-  "signature": "j6OrdnKtOScVVhh0xQZhV9sTmhG67P4ctUFL3hm4sAaGFAq/5F2KHvVygnMzqNa4mJvvXvacL6NZIhLBLfjDDQ=="
+  "version": "1.5.2",
+  "file": "DATUM-1.5.2.asar",
+  "size": 5535340,
+  "sha256": "142372834511aa9cd52d040d9dd2a59a15c9f1107159e5bcb8eea13d32aecd1e",
+  "notes": "Quotes you can rely on: the margin is now a true margin (20% of the fee), uncosted work shows as hours still to cost, Studio shows a quote's suggested fee, and New project asks whether it's a quote or a won job. The Studio view buttons now sit above the team.",
+  "publishedAt": "2026-12-03T22:28:39.651Z",
+  "signature": "EV/vkz1NX30B5Q5T66W6EzhRzc/65i+/ocsfrGEP6Yf2vj5kjB5Fei4v7zKUZDK2y0Pl7sG1SuwrZ4XOQW2dAA=="
 }
