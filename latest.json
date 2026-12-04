@@ -1,9 +1,9 @@
 {
-  "version": "1.5.2",
-  "file": "DATUM-1.5.2.asar",
-  "size": 5535340,
-  "sha256": "142372834511aa9cd52d040d9dd2a59a15c9f1107159e5bcb8eea13d32aecd1e",
-  "notes": "Quotes you can rely on: the margin is now a true margin (20% of the fee), uncosted work shows as hours still to cost, Studio shows a quote's suggested fee, and New project asks whether it's a quote or a won job. The Studio view buttons now sit above the team.",
-  "publishedAt": "2026-12-03T22:28:39.651Z",
-  "signature": "EV/vkz1NX30B5Q5T66W6EzhRzc/65i+/ocsfrGEP6Yf2vj5kjB5Fei4v7zKUZDK2y0Pl7sG1SuwrZ4XOQW2dAA=="
+  "version": "1.5.3",
+  "file": "DATUM-1.5.3.asar",
+  "size": 5534566,
+  "sha256": "fcdb89c03d0212e0759ac746aa003226bcfb5ba38b0e66c09bf73233dd0f1753",
+  "notes": "Quotes are simpler: the suggested fee is the planned time × each person's rate, with no margin box (most studios build their margin into charge-out rates). In Fees, \"A little fast\" now means a job is on course to use more than 90% of its fee.",
+  "publishedAt": "2026-12-04T08:21:39.221Z",
+  "signature": "DHCOChM3oY8ZudSbTllK7do9SwuN+x/n1AVDm+o9mk+8dNWl0nUqi2JEApQAdZDbYWQIk3MUCraoVQeAIbpNCg=="
 }
